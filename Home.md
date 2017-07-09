@@ -1,4 +1,3 @@
-Welcome to the practical-vim wiki!
 
 # Practical Vim Summary
 ## Overview
